@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Hebrew:wght@100..800&family=Playwrite+GB+S+Guides:ital@0;1&display=swap');
+
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* body.css */
+body {
+    direction: rtl;
+    font-family: 'Playpen Sans Hebrew', 'Arial', sans-serif;
+}
+
+/* main.css */
+main {
+    border: 1px solid #000;
+    width: 95%;
+    height: auto;
+    margin: 1% auto;
+}
+
+main header {
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    height: auto;
+    background: linear-gradient(90deg, #ff7e5f, #feb47b);
+}
+
+main .section-info {
+    padding: 2%;
+ }
+
+ main .flex-row {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+ }
+
+/* general classes */
+.img-small {
+    width: 100px;
+    height: auto;
+    border: 1px solid #000;
+    border-radius: 5px;         
+    background: none;
+    opacity: 1;
+}
+
+p {
+    line-height: 1;
+    margin: 0.9em 0;
+}
+
